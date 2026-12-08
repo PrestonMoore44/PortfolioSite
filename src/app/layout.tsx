@@ -76,7 +76,7 @@ const jsonLd = {
       jobTitle: site.role,
       description: site.description,
       url: site.url,
-      image: `${site.url}/opengraph-image`,
+      image: `${site.url}/preston-moore.jpg`,
       email: `mailto:${site.email}`,
       address: { "@type": "PostalAddress", addressLocality: "Los Angeles", addressRegion: "CA", addressCountry: "US" },
       worksFor: { "@type": "Organization", name: "Motion Picture Association" },

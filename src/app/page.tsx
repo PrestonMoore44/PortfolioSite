@@ -1,6 +1,8 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
+import portrait from "@/assets/preston-moore.jpg";
 import { credentials, projects, roles, site, skills, stats } from "@/content/site";
 
 const pad = (value: number) => String(value).padStart(2, "0");
@@ -52,35 +54,48 @@ export default function Home() {
 
       <main id="main">
         <section id="top" className="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-8 sm:pb-24 sm:pt-28">
-          <h1>
-            <span className="eyebrow flex items-start gap-2.5 leading-relaxed">
-              <span className="pulse mt-[0.45em] h-2 w-2 shrink-0 rounded-full bg-accent" aria-hidden="true" />
-              <span>
-                {site.name} · {site.role} · {site.location}
-              </span>
-            </span>
-            <span className="display mt-6 block max-w-5xl text-[clamp(2.75rem,9.5vw,7rem)]">
-              Complex products, made to feel <em className="text-accent">simple.</em>
-            </span>
-          </h1>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-            I&rsquo;m Preston. I lead frontend engineering for TPN+ at the Motion Picture Association, where I design
-            and ship the hard parts: AI review, QC workflows, role-based access. I also founded and built Breakout
-            Alerts.
-          </p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a
-              href={`mailto:${site.email}`}
-              className="rounded-full bg-accent px-6 py-3 text-center font-medium text-accent-ink transition-opacity hover:opacity-85"
-            >
-              Get in touch
-            </a>
-            <a
-              href="#work"
-              className="rounded-full border border-line px-6 py-3 text-center font-medium transition-colors hover:border-fg"
-            >
-              See selected work
-            </a>
+          <div className="lg:flex lg:flex-row-reverse lg:items-start lg:justify-between lg:gap-12">
+            <Image
+              src={portrait}
+              alt="Portrait of Preston Moore II"
+              priority
+              placeholder="blur"
+              sizes="(min-width: 1024px) 176px, 80px"
+              className="mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover lg:mb-0 lg:mt-2 lg:h-44 lg:w-44"
+            />
+            <div>
+              <h1>
+                <span className="eyebrow flex items-start gap-2.5 leading-relaxed">
+                  <span className="pulse mt-[0.45em] h-2 w-2 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+                  <span>
+                    {site.name} · {site.role} · {site.location}
+                  </span>
+                </span>
+                <span className="display mt-6 block max-w-5xl text-[clamp(2.75rem,9.5vw,7rem)]">
+                  Complex products, made to feel <em className="text-accent">simple.</em>
+                </span>
+              </h1>
+              <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
+                I&rsquo;m Preston. I lead frontend engineering for TPN+ at the Motion Picture Association, where I design
+                and ship the hard parts: AI review, QC workflows, role-based access. I also founded and built Breakout
+                Alerts.
+              </p>
+              <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <a
+                  href={`mailto:${site.email}`}
+                  className="rounded-full bg-accent px-6 py-3 text-center font-medium text-accent-ink transition-opacity hover:opacity-85"
+                >
+                  Get in touch
+                </a>
+                <a
+                  href="#work"
+                  className="rounded-full border border-line px-6 py-3 text-center font-medium transition-colors hover:border-fg"
+                >
+                  See selected work
+                </a>
+              </div>
+
+            </div>
           </div>
 
           <Reveal className="mt-16 sm:mt-24">
