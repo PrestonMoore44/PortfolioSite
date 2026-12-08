@@ -57,6 +57,13 @@ body {
   text-wrap: balance;
 }
 
+/* centres the portrait on the two-line headline: eyebrow + gap, then half the height difference */
+@media (min-width: 1024px) {
+  .hero-portrait {
+    margin-top: calc(2.75rem + (2 * 0.98 * clamp(2.75rem, 9.5vw, 7rem) - 13rem) / 2);
+  }
+}
+
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 0.75rem;

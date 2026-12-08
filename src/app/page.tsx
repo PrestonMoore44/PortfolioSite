@@ -60,8 +60,8 @@ export default function Home() {
               alt="Portrait of Preston Moore II"
               priority
               placeholder="blur"
-              sizes="(min-width: 1024px) 176px, 80px"
-              className="mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover grayscale contrast-[1.08] lg:mb-0 lg:mt-2 lg:h-44 lg:w-44"
+              sizes="(min-width: 1024px) 208px, 80px"
+              className="hero-portrait mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover grayscale contrast-[1.08] lg:mb-0 lg:h-52 lg:w-52"
             />
             <div>
               <h1>
