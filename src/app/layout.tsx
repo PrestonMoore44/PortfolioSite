@@ -54,10 +54,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0b0b0a" },
-    { media: "(prefers-color-scheme: light)", color: "#f6f5f0" },
-  ],
+  themeColor: "#0b0b0a",
+  colorScheme: "dark",
 };
 
 const personId = `${site.url}/#person`;

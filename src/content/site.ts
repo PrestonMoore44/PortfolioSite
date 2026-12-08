@@ -1,3 +1,8 @@
+import type { StaticImageData } from "next/image";
+import iosChart from "@/assets/breakout-alerts-ios-chart.png";
+import iosFeed from "@/assets/breakout-alerts-ios-feed.png";
+import webFeed from "@/assets/breakout-alerts-web.png";
+
 export const site = {
   name: "Preston Moore II",
   shortName: "Preston Moore",
@@ -27,9 +32,14 @@ export interface Stat {
 export const stats: Stat[] = [
   { value: "10 hrs", label: "of manual QC saved every week by an AI reviewer I designed" },
   { value: "+45%", label: "meeting engagement in 2 months after a dashboard redesign" },
-  { value: "$450K", label: "first-30-day revenue the billing system I built helped Lindy reach" },
+  { value: "$450K", label: "revenue in Lindy\u2019s first 30 days, on billing I built" },
   { value: "6", label: "engineers led through end-to-end delivery" },
 ];
+
+export interface Shot {
+  src: StaticImageData;
+  alt: string;
+}
 
 export interface Project {
   title: string;
@@ -39,9 +49,27 @@ export interface Project {
   tags: string[];
   href?: string;
   linkLabel?: string;
+  shots?: { web: Shot; phones: Shot[] };
 }
 
 export const projects: Project[] = [
+  {
+    title: "Breakout Alerts",
+    context: "Founder · solo build",
+    summary:
+      "An automated trading-signals and bot-execution platform: algorithmic strategy engine, trade execution through broker APIs, and Stripe subscription billing. Web app, separate API service, and a React Native app.",
+    outcome: "Web app shipped, mobile app on TestFlight.",
+    tags: ["Next.js", "React Native", "Node.js", "PostgreSQL", "Stripe"],
+    href: "https://breakoutalerts.io",
+    linkLabel: "breakoutalerts.io",
+    shots: {
+      web: { src: webFeed, alt: "Breakout Alerts web dashboard showing the live signal feed and strategy performance" },
+      phones: [
+        { src: iosFeed, alt: "Breakout Alerts iOS app signal feed" },
+        { src: iosChart, alt: "Breakout Alerts iOS app signal detail with price chart" },
+      ],
+    },
+  },
   {
     title: "First Pass",
     context: "Motion Picture Association · TPN+",
@@ -57,16 +85,6 @@ export const projects: Project[] = [
       "An in-platform QC system with threaded comment and issue models, a six-state issue lifecycle, and an append-only event log for KPI reporting. I authored the PRD and architected the build.",
     outcome: "Replaced an external Monday.com process.",
     tags: ["System design", "React", "TypeScript"],
-  },
-  {
-    title: "Breakout Alerts",
-    context: "Founder · solo build",
-    summary:
-      "An automated trading-signals and bot-execution platform: algorithmic strategy engine, trade execution through broker APIs, and Stripe subscription billing. Web app, separate API service, and a React Native app.",
-    outcome: "Web app shipped, mobile app on TestFlight.",
-    tags: ["Next.js", "React Native", "Node.js", "PostgreSQL", "Stripe"],
-    href: "https://breakoutalerts.io",
-    linkLabel: "breakoutalerts.io",
   },
   {
     title: "Assessor Dashboard",

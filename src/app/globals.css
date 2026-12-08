@@ -11,19 +11,6 @@
   color-scheme: dark;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: #f6f5f0;
-    --surface: #ffffff;
-    --line: #dddbd2;
-    --fg: #16160f;
-    --muted: #5c5b54;
-    --accent: #3f6212;
-    --accent-ink: #ffffff;
-    color-scheme: light;
-  }
-}
-
 @theme inline {
   --color-bg: var(--bg);
   --color-surface: var(--surface);

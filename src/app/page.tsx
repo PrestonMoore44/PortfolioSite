@@ -61,7 +61,7 @@ export default function Home() {
               priority
               placeholder="blur"
               sizes="(min-width: 1024px) 176px, 80px"
-              className="mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover lg:mb-0 lg:mt-2 lg:h-44 lg:w-44"
+              className="mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover grayscale contrast-[1.08] lg:mb-0 lg:mt-2 lg:h-44 lg:w-44"
             />
             <div>
               <h1>
@@ -143,6 +143,29 @@ export default function Home() {
                         ))}
                       </ul>
                     </div>
+                    {project.shots && (
+                      <div className="grid items-end gap-4 pt-4 lg:col-span-11 lg:col-start-2 lg:grid-cols-12 lg:gap-6">
+                        <Image
+                          src={project.shots.web.src}
+                          alt={project.shots.web.alt}
+                          placeholder="blur"
+                          sizes="(min-width: 1024px) 660px, 100vw"
+                          className="h-auto w-full rounded-xl border border-line lg:col-span-8"
+                        />
+                        <div className="grid grid-cols-2 gap-4 lg:col-span-4 lg:gap-6">
+                          {project.shots.phones.map((shot) => (
+                            <Image
+                              key={shot.alt}
+                              src={shot.src}
+                              alt={shot.alt}
+                              placeholder="blur"
+                              sizes="(min-width: 1024px) 160px, 45vw"
+                              className="h-auto w-full rounded-[1.25rem] border border-line"
+                            />
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </article>
                 </Reveal>
               </li>
