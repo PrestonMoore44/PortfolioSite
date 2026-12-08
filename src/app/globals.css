@@ -8,6 +8,7 @@
   --muted: #a09f97;
   --accent: #d7f36b;
   --accent-ink: #12130b;
+  --hero-size: clamp(2.5rem, 6.8vw, 5.5rem);
   color-scheme: dark;
 }
 
@@ -60,8 +61,12 @@ body {
 /* centres the portrait on the two-line headline: eyebrow + gap, then half the height difference */
 @media (min-width: 1024px) {
   .hero-portrait {
-    margin-top: calc(2.75rem + (2 * 0.98 * clamp(2.75rem, 9.5vw, 7rem) - 13rem) / 2);
+    margin-top: calc(2.75rem + (2 * 0.98 * var(--hero-size) - 11rem) / 2);
   }
+}
+
+.hero-title {
+  font-size: var(--hero-size);
 }
 
 .eyebrow {

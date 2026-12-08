@@ -60,25 +60,25 @@ export default function Home() {
               alt="Portrait of Preston Moore II"
               priority
               placeholder="blur"
-              sizes="(min-width: 1024px) 208px, 80px"
-              className="hero-portrait mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover grayscale contrast-[1.08] lg:mb-0 lg:h-52 lg:w-52"
+              sizes="(min-width: 1024px) 176px, 80px"
+              className="hero-portrait mb-8 h-20 w-20 shrink-0 rounded-full border border-line object-cover grayscale contrast-[1.08] lg:mb-0 lg:h-44 lg:w-44"
             />
             <div>
               <h1>
                 <span className="eyebrow flex items-start gap-2.5 leading-relaxed">
                   <span className="pulse mt-[0.45em] h-2 w-2 shrink-0 rounded-full bg-accent" aria-hidden="true" />
                   <span>
-                    {site.name} · {site.role} · {site.location}
+                    {site.name} · {site.location}
                   </span>
                 </span>
-                <span className="display mt-6 block max-w-5xl text-[clamp(2.75rem,9.5vw,7rem)]">
-                  Complex products, made to feel <em className="text-accent">simple.</em>
+                <span className="display hero-title mt-6 block max-w-5xl">
+                  Senior frontend engineer for <em className="text-accent">high-stakes</em> products.
                 </span>
               </h1>
               <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-                I&rsquo;m Preston. I lead frontend engineering for TPN+ at the Motion Picture Association, where I design
-                and ship the hard parts: AI review, QC workflows, role-based access. I also founded and built Breakout
-                Alerts.
+                I&rsquo;m Preston. I lead frontend engineering for TPN+, the Motion Picture Association&rsquo;s security
+                and compliance platform, where I design and ship AI review, QC workflows, and role-based access. Before
+                that I built billing at Lindy, and I founded Breakout Alerts, a trading-signals platform.
               </p>
               <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
